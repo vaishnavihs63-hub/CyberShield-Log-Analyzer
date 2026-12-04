@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield - Log Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div>
+            <h1>🛡️ CyberShield</h1>
+            <p>Security Log Analyzer</p>
+        </div>
+        <span class="status">● System Active</span>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Security Monitoring Dashboard</h2>
+            <p>Analyze system logs and identify suspicious login activity.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Logs</h3>
+                <p id="totalLogs">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Failed Logins</h3>
+                <p id="failedLogins">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Suspicious IPs</h3>
+                <p id="suspiciousIPs">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Security Alerts</h3>
+                <p id="securityAlerts">0</p>
+            </div>
+        </section>
+
+        <section class="analyzer">
+            <h2>Log Analysis</h2>
+            <p>Paste your sample security logs below:</p>
+
+            <textarea id="logInput"
+                placeholder="Paste security log entries here..."></textarea>
+
+            <div class="actions">
+                <button id="analyzeBtn">Analyze Logs</button>
+                <button id="sampleBtn">Load Sample Logs</button>
+                <button id="clearBtn">Clear</button>
+            </div>
+        </section>
+
+        <section class="results">
+            <h2>Analysis Results</h2>
+
+            <div id="alertMessage">
+                No analysis performed yet.
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Log Entry</th>
+                            <th>Result</th>
+                            <th>Severity</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsBody">
+                        <tr>
+                            <td colspan="3">No results available.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CyberShield Security Log Analyzer | Educational Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
