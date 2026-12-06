@@ -81,3 +81,26 @@ identify failed login attempts, detect repeated
 login patterns, and display security alerts.
 
 Further testing is required before final deployment.
+## 7. Live Deployment Verification
+
+**Deployment Platform:** Render
+
+**Application URL:** https://cybershield-log-analyzer.onrender.com
+
+**API Endpoint:** https://cybershield-log-analyzer.onrender.com/api/status
+
+**Deployment Status:** Successful
+
+### Testing Performed
+
+1. Verified that the application loads through the public URL.
+2. Verified the API status endpoint.
+3. Tested sample security log analysis.
+4. Verified failed login detection.
+5. Verified suspicious IP identification.
+6. Tested repeated failed login alerts.
+7. Tested the Clear functionality.
+
+### Conclusion
+
+The CyberShield Log Analyzer was successfully deployed using Render. The application was tested using sample security logs and successfully identified repeated failed login attempts and suspicious IP activity.
