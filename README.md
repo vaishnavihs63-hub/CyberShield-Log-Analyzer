@@ -86,3 +86,25 @@ monitoring or automatic IP blocking.
 CyberShield demonstrates basic security log analysis
 and repeated failed login detection through a
 web-based dashboard.
+## Live Deployment
+
+**Project Name:** CyberShield – Log Analyzer
+
+**Live Application:** https://cybershield-log-analyzer.onrender.com
+
+**Deployment Platform:** Render
+
+**Backend:** Node.js and Express.js
+
+**Source Code:** GitHub
+
+### Deployment Status
+Successfully deployed and tested on Render.
+
+### Features Tested
+- Security log analysis
+- Failed login detection
+- Suspicious IP identification
+- Repeated login attempt alerts
+- Clear analysis functionality
+- API status endpoint
